@@ -30,7 +30,7 @@ Play against the computer, track your wins/losses/ties, and enjoy a colorful UI 
 ### 1. Clone the repo
 
 ```bash
-git clone https://github.com/your-username/rock-paper-scissors.git
+git clone https://github.com/prinsipekumar/rock-paper-scissors.git
 cd rock-paper-scissors
 ```
 
